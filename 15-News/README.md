@@ -1,10 +1,11 @@
 # 15-News · AI 资讯索引（MOC）
 
 > 本文件由每日任务自动维护，作为资讯分区的检索入口。
-> 最后更新：2026-12-14
+> 最后更新：2026-12-15
 
 ## 📅 日报（每日 09:00 更新）
 
+- [2026-12-15 · AI资讯日报](2026-12-15-AI资讯日报.md) —— **DeepSeek V4.1 Flash 开源刷屏（HN 77 权重 + HN 167 实测）**；Ask HN「如何应对 AI 焦虑」636 评论置顶；Grad（traces 训小模型击败前沿模型，HN 153）与 AgentJam（A2A 市场）两条 Agent 新基建；英国勒令 Meta 开放 WhatsApp 给竞品 Agent；iDroid 13k、51bodila 四仓刷星矩阵、中文项目三上榜（语核酱 Live2D 工作台等）
 - [2026-12-14 · AI资讯日报](2026-12-14-AI资讯日报.md) —— **"AI每15天写完一个公共互联网"(HN 407)+年轻观众抛弃AI内容(HN 485)**；AI Hulud针对AI Agent的活跃恶意活动(HN 98)；Kaiser护士因AI罢工(HN 46)；simbox(Linux跑Apple生态)/open-factory-spec(Warp软件工厂规范)/sleepytoken新上榜；iDroid 12.1k霸榜
 - [2026-12-13 · AI资讯日报](2026-12-13-AI资讯日报.md) —— **WSJ:OpenAI收入明显放缓(HN 112)+Duolingo-68%被诉**；AI破解俄罗斯末日电台UVB-76(HN 43)+HDCP 2.x；No Slop UI反AI烂UI skill(HN 100)；iDroid三天10.1k破万；Meta开源universal-brain五模态脑信号基础模型；⚠️51bodila双仓刷星嫌疑
 - [2026-12-12 · AI资讯日报](2026-12-12-AI资讯日报.md) —— **"Amodei想借TRACE Act消灭开源LLM"(HN 1790，监管战争推向高潮)**；密码学研究者联署声明回应恐慌叙事(HN 337)；GPT-6.3 Astra差Fable 5.2一分但成本1/4(HN 200)；Stripe扣$226k陷入"AI炼狱"；iDroid两天8.1k登顶+安卓/Windows跑iOS双爆发

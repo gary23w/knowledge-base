@@ -1,0 +1,7 @@
+{
+  "patrol_interval_hours": 4,
+  "morning_brief_hour": 8,
+  "standing_permissions": ["draft_reply", "summarize_meeting"],
+  "high_impact_actions": ["send_email", "make_payment", "book_meeting"],
+  "stale_followup_after_rounds": 1
+}
