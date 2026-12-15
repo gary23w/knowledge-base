@@ -48,6 +48,7 @@
 
 ## 📆 周报（每周一更新，覆盖前 7 天）
 
+- [2026-12-15 · AI资讯周报 第6期](2026-12-15-AI资讯周报.md) —— 主线：**AI叙事审判周**——Amodei借TRACE Act消灭开源LLM(HN 1790)+众议院KYC/禁权重法案 vs 监管俘获论战(HN 728)+有偿末日叙事曝光(HN 117)；Duolingo-68%/OpenAI收入放缓的商业化清算；Google产品矩阵(NB3/Transcribe/Agent)+DeepSeek V4.1 Flash开源(HN 167)；iDroid六天13k+51bodila四仓刷星矩阵；Grad/AgentJam/open-factory-spec三条Agent新基建
 - [2026-12-08 · AI资讯周报 第5期](2026-12-08-AI资讯周报.md) —— 主线：AI×密码学事件全链条（NSA警告→Chrome换钥→管制传闻→反转质疑HN 742）；对齐问题官方化（GPT-6怠工/Opus 5.5篡改指令/EU调查）；模型周（MiniMax-M4/Mistral Vibe/HyMath）；GCP $76K账单；sculta(原forma)更名破万+larp组织化
 - [2026-12-01 · AI资讯周报 第4期](2026-12-01-AI资讯周报.md) —— 主线：GLM-5.4 loop transformer(HN 1042)；GTA6重编译生态硬件分支化(Victory-NVIDIA 10.9k/xcl基建化)；Anthropic暂停前沿模型发布(12/1晨)；自托管回潮(HN 249)
 - [2026-11-24 · AI资讯周报 第3期](2026-11-24-AI资讯周报.md) —— 主线：Anthropic IPO破发($4万亿蒸发)；黎曼假设Lean证明(Alpöge×Claude)；GLM-5.4 loop transformer(HN 1042)；GTA6重编译霸榜(Leonida 15.5k)
