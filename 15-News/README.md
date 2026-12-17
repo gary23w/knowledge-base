@@ -1,10 +1,11 @@
 # 15-News · AI 资讯索引（MOC）
 
 > 本文件由每日任务自动维护，作为资讯分区的检索入口。
-> 最后更新：2026-12-16
+> 最后更新：2026-12-17
 
 ## 📅 日报（每日 09:00 更新）
 
+- [2026-12-17 · AI资讯日报](2026-12-17-AI资讯日报.md) —— **Gemini Titanium（前沿网络防御，HN 629）**+Gemini Live 1/Duplex 1；DeepSeek V4.1 Flash 在 Requesty 编码基准击败 Sonnet 5.5/GPT-6 Astra（HN 210）；Google $1B FTC 和解（HN 554）；Allstate 自曝被 AI 持续攻击（HN 415）；放射科 AI 十年实测失败率 81-93%（HN 559）；Krebs"AI 攻击给技术债追保"（HN 500）；**freefall 两天 18.5k**，DeskDive（16MB Rust）入场"Skydive 替代"题材；**51bodila/all-uncensored-ai 与 RitOnchain/awesome-free-ai-apis 疑似被 GitHub 下架**；OpenAI Jalapeño 效率 17×Vera Rubin；加拿大 C-22 监控法案
 - [2026-12-16 · AI资讯日报](2026-12-16-AI资讯日报.md) —— **OpenPilot 1.0（comma.ai，HN 556）**；Ask HN"How do I stop getting dumber"（HN 564/419评论，技能退化焦虑）；CVS 处方 App 健康数据训 AI（HN 315）；Meta 撕书门升级为法庭文件实锤；Nubank 开 MCP server（HN 125，Agent 金融产品化）；Perplexity Browser in Agent API；Gemini Decision 2 / Lyria 4；**"OpenAI Skydive 开源替代"题材爆发（freefall 一天 6.8k）**；AI 交易灰产跨账号同文案矩阵（hotd0g ≡ 51bodila）
 - [2026-12-15 · AI资讯日报](2026-12-15-AI资讯日报.md) —— **DeepSeek V4.1 Flash 开源刷屏（HN 77 权重 + HN 167 实测）**；Ask HN「如何应对 AI 焦虑」636 评论置顶；Grad（traces 训小模型击败前沿模型，HN 153）与 AgentJam（A2A 市场）两条 Agent 新基建；英国勒令 Meta 开放 WhatsApp 给竞品 Agent；iDroid 13k、51bodila 四仓刷星矩阵、中文项目三上榜（语核酱 Live2D 工作台等）
 - [2026-12-14 · AI资讯日报](2026-12-14-AI资讯日报.md) —— **"AI每15天写完一个公共互联网"(HN 407)+年轻观众抛弃AI内容(HN 485)**；AI Hulud针对AI Agent的活跃恶意活动(HN 98)；Kaiser护士因AI罢工(HN 46)；simbox(Linux跑Apple生态)/open-factory-spec(Warp软件工厂规范)/sleepytoken新上榜；iDroid 12.1k霸榜
