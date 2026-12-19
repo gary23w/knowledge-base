@@ -1,10 +1,11 @@
 # 15-News · AI 资讯索引（MOC）
 
 > 本文件由每日任务自动维护，作为资讯分区的检索入口。
-> 最后更新：2026-12-18
+> 最后更新：2026-12-19
 
 ## 📅 日报（每日 09:00 更新）
 
+- [2026-12-19 · AI资讯日报](2026-12-19-AI资讯日报.md) —— **Gemini Helium 发布（HN 597/479评论，Google 本周第 4 款）**；**Neel Nanda 辞职 Google DeepMind 警告"AI Chernobyl"（HN 131，顶级可解释性研究员出走）**；Muse Glimmer 1.5 30B 开源（HN 268）；美国零售商下架 AI 聊天玩具（HN 102）；"AI 时代 LICENSE 还有何意义"大辩论（HN 135/202评论）；hamel 批 AI Benchmarks（HN 476）；**freefall 四天 30.7k + anthropics/rattle 官方开源 8.7k**；⚠️uncensored 引流仓甄别
 - [2026-12-18 · AI资讯日报](2026-12-18-AI资讯日报.md) —— **Mistral 5 Nano/Flash（1M 上下文，HN 909）**；**Opus 5.5 拦截"华为本地部署调研"（HN 704）**；加拿大 C-22 两日累计 HN 2429/1012评论；众议院第二部反开源法案 Safe AI Act 文本流出；80 岁 Show HN 智慧圆桌（HN 476）；NostrFace 用 Nostr 协议分发"不可审查"开源权重；freefall 三天 26k；**51bodila 全矩阵+RitOnchain 确认被 GitHub 清理**；Plumb（自动 0day 多 Agent）与 Gemini Titanium 攻防对垒；中文 3 席上榜（siri-llm 1.5k 新上榜）
 - [2026-12-17 · AI资讯日报](2026-12-17-AI资讯日报.md) —— **Gemini Titanium（前沿网络防御，HN 629）**+Gemini Live 1/Duplex 1；DeepSeek V4.1 Flash 在 Requesty 编码基准击败 Sonnet 5.5/GPT-6 Astra（HN 210）；Google $1B FTC 和解（HN 554）；Allstate 自曝被 AI 持续攻击（HN 415）；放射科 AI 十年实测失败率 81-93%（HN 559）；Krebs"AI 攻击给技术债追保"（HN 500）；**freefall 两天 18.5k**，DeskDive（16MB Rust）入场"Skydive 替代"题材；**51bodila/all-uncensored-ai 与 RitOnchain/awesome-free-ai-apis 疑似被 GitHub 下架**；OpenAI Jalapeño 效率 17×Vera Rubin；加拿大 C-22 监控法案
 - [2026-12-16 · AI资讯日报](2026-12-16-AI资讯日报.md) —— **OpenPilot 1.0（comma.ai，HN 556）**；Ask HN"How do I stop getting dumber"（HN 564/419评论，技能退化焦虑）；CVS 处方 App 健康数据训 AI（HN 315）；Meta 撕书门升级为法庭文件实锤；Nubank 开 MCP server（HN 125，Agent 金融产品化）；Perplexity Browser in Agent API；Gemini Decision 2 / Lyria 4；**"OpenAI Skydive 开源替代"题材爆发（freefall 一天 6.8k）**；AI 交易灰产跨账号同文案矩阵（hotd0g ≡ 51bodila）
